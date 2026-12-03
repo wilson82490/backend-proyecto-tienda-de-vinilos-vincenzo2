@@ -110,6 +110,11 @@ Poblar vinilos de ejemplo:
 npm run seed
 ```
 
+El seeder elimina los vinilos existentes antes de crear los datos de ejemplo.
+Las portadas se sirven desde [Cover Art Archive](https://musicbrainz.org/doc/Cover_Art_Archive/API)
+y pueden corresponder a otra edición del álbum. Comprueba los derechos de uso
+de cada imagen antes de publicarla, especialmente para uso comercial.
+
 Poblar usuarios de ejemplo:
 
 ```bash
